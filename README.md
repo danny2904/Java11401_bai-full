@@ -2,8 +2,8 @@
 
 Mã nguồn **bản full** của phần bài giải môn Lập trình nâng cao (11401): mỗi buổi một thư mục,
 đúng cây tệp và đúng thứ tự bài tập như phiếu. Tự làm trước bằng **bản khuyết**
-(`bai-giai-khuyet` — khung mã để trống phần xử lý), xem bài giải trong phiếu, rồi đối chiếu với
-thư mục tương ứng ở đây.
+(https://github.com/danny2904/Java11401_bai-giai — khung mã để trống phần xử lý), xem bài giải
+trong phiếu, rồi đối chiếu với thư mục tương ứng ở đây.
 
 - Yêu cầu: **JDK 21** trở lên (`javac --release 21`).
 - Buổi 10–11 đã kèm sẵn `quanan.db` và hai tệp jar trong `lib/` (`sqlite-jdbc-3.46.1.3.jar`,
