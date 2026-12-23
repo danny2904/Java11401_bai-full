@@ -24,7 +24,7 @@ trong phiếu, rồi đối chiếu với thư mục tương ứng ở đây.
 | 8 | `buoi08/src/` | Layout, sự kiện, menu, bảng phiếu: `ThemMonUI`, `QuanLyQuanAnUI` | `cd buoi08 && javac -d out src/model/*.java src/ui/*.java src/test/*.java && java -cp out test.TestQuanLyQuanAnUI` |
 | 9 | `buoi09/src/` | Giao diện nâng cao: cây, bảng, hộp thoại xác nhận, chọn tệp | `cd buoi09 && javac -d out src/model/*.java src/ui/*.java src/test/*.java && java -cp out test.TestQuanLyQuanAnUI` |
 | 10 | `buoi10/` | JDBC trên SQLite + JUnit 5: `KetNoi`, `KhoCSDL`, `BaoCao`, `HoaDon`, các lớp test | `cd buoi10 && javac -encoding UTF-8 -cp "lib/*" -d out src/model/*.java src/ui/*.java src/test/*.java && java -cp "out:lib/*" test.TestQuanLyQuanAnUI` |
-| 11 | `buoi11/` | JDBC nâng cao: `KhoBan`, `KhoDongMon`, `TestDoc`, `TestKhoBan` | `cd buoi11 && javac -encoding UTF-8 -cp "lib/*" -d out src/model/*.java src/ui/*.java src/test/*.java && java -cp "out:lib/*" test.TestDoc` |
+| 11 | `buoi11/` | JDBC nâng cao: `KhoBan`, `KhoPhieu`, `TestDoc`, `TestKhoBan` | `cd buoi11 && javac -encoding UTF-8 -cp "lib/*" -d out src/model/*.java src/ui/*.java src/test/*.java && java -cp "out:lib/*" test.TestDoc` |
 
 Trên Windows, dấu `:` ngăn cách đường dẫn classpath đổi thành `;` (ví dụ `-cp "out;lib/*"`).
 

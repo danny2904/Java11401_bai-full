@@ -8,7 +8,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 /** Buổi 11 — lớp kho của bảng dongmon: thêm lô dòng món và báo cáo doanh thu theo ngày. */
-public class KhoDongMon {
+public class KhoPhieu {
     public void luuDong(Connection conn, String maPhieu, DongMon d) throws SQLException {
         String sql = "INSERT OR REPLACE INTO dongmon(ma, maMon, maPhieu, soLuong, donGia) VALUES (?,?,?,?,?)";
         try (PreparedStatement ps = conn.prepareStatement(sql)) {
